@@ -1,0 +1,245 @@
+%-------------------------
+% Resume in Latex
+% Author : Abey George
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\RequirePackage{fontawesome}
+\usepackage{tikz}
+\usetikzlibrary{svg.path}
+
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+% \pagestyle{fancy}
+% \fancyhf{} % clear all header and footer fields
+% \fancyfoot{}
+% \renewcommand{\headrulewidth}{0pt}
+% \renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      \textit{\large#3} & \textit{\small #4} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-10pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\resumeProject}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-3pt}
+}
+
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Prajjwal Sharma} \\ \vspace{1pt}
+    Delhi, India \\ \vspace{1pt}
+    \small \href{tel:9354784503}{\raisebox{-0.1\height}\faPhone\ \underline{9354784503}} ~
+    \href{mailto:prajjwalbh25@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{prajjwalbh25@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/prajjwaldev/}{\raisebox{-0.2\height}\faLinkedinSquare\ \underline{LinkedIn}} ~
+    \href{https://github.com/prajjwal2-3}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}} ~
+    \href{https://prajjwal.dev/}{\raisebox{-0.2\height}\faGlobe\ \underline{Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Maharaja Agrasen Institute of Technology}{2022-2026}
+      {Bachelor of Technology in Electronics and Communication}{Delhi, India}
+      
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{PROFESSIONAL EXPERIENCE}
+  \resumeSubHeadingListStart
+       \resumeSubheading
+      {RelevAInce}{April 2025 - Present}
+      {Full stack Engineer}{Dallas, Remote}
+      \resumeItemListStart
+      \resumeItem{
+      Redesigned the complete user interface in TypeScript with strict type safety, rewriting critical interfaces with a modern, minimalistic design. 
+      }
+      \resumeItem{
+     Increased \textbf{automated test coverage} from \textbf{20\% to 86\%} across the entire codebase, significantly improving system reliability. Implemented end-to-end \textbf{analytics and observability using Mixpanel and Grafana}.
+      }
+     \resumeItem{
+  Developed an \textbf{AI-powered sensitive information redaction tool}, enabling automated detection and secure redaction of confidential legal data, currently used by law firms in dallas and generating over \textbf{\$2,000+ in MRR}.
+}
+\resumeItem{
+Currently working on a \textbf{large scale contract analyst} , which could mimic the workflow of an actual lawyer using agentic tools and is intended to help law firms \textbf{reduce manual review time by 85\%-90\%}
+}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Conqr AI}{May 2024 - April 2025}
+      {Full stack Engineer}{London, Remote}
+      \resumeItemListStart
+        \resumeItem{Developed \textbf{Conqr Connect}, an AI-powered feature using \textbf{AWS SES}, \textbf{Lambda}, and \textbf{S3} to automate email thread capturing and context understanding, enabling contract review, summarization, and drafting directly from email conversations, significantly enhancing workflow efficiency.}
+        \resumeItem{Built a comprehensive document review and analysis tool leveraging \textbf{vector embeddings and vector similarity search} for reviewing documents against large legal rulebooks, providing deep insights and accelerating legal research.}
+        \resumeItem{Optimised data ingestion timeline from more than 5 minutes to less than a minute for around 25 documents using \textbf{Go's concurrency model} for parallel processing tasks.}
+        \resumeItem{Developed an \textbf{AI-powered live document editor} (Co-Pilot for Document), enabling \textbf{40\% faster contract drafting} and \textbf{50\% fewer conflicts} in legal documents.}
+       
+      \resumeItemListEnd
+ 
+   \resumeSubheading
+      {YouOceans}{}
+      {Backend Developer}{}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{fully serverless backend} using Node.js, set up \textbf{CI/CD with GitHub Actions} to containerize the app via ECR and auto-deploy it to AWS Lambda behind API Gateway, allowing cost-efficient, \textbf{scalable API hosting}.}
+        \resumeItem{Developed an intelligent \textbf{audio processing pipeline} in Python from openly available Hydrophones S3 buckets, ran a \textbf{whale-call detection ML model}, and stored the analysis in PostgreSQL (RDS).}
+       \resumeItem{Built an on-demand data generation system using a \textbf{Redis-backed job queue}, reducing data unavailability by 95\% and ensuring real-time freshness for large-scale client requests.}
+      \resumeItemListEnd
+  
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+\resumeSubHeadingListStart
+  \resumeProject
+  {\href{https://ping-pal-landing.vercel.app/}{\textbf{PingPal} \href{https://github.com/prajjwal2-3/Pingpal-worker}{\faGithub}} $|$ \small{Next.js, PostgreSQL, Cloudflare, Redis}}{}
+  \resumeItemListStart
+  \resumeItem{Built a \textbf{real-time endpoint health monitoring system}, capable of handling \textbf{thousands of checks per minute} with minimal latency.}
+  \resumeItem{Implemented a \textbf{Redis-backed job queue and Bun-based scheduler}, automating ping tasks, aggregating metrics, and providing real-time observability.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+
+%-----------SKILLS-----------
+\section{TECHNICAL SKILLS}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Languages:} Go (Golang), JavaScript, TypeScript, Python \\
+      \textbf{Backend:} Node.js, Express, Bun, FastAPI, WebSockets, GraphQL, gRPC, tRPC, Langchain \\
+      \textbf{Frontend:} React.js, Next.js, TanStack Query, Zustand, Redux, Framer Motion \\
+      \textbf{Cloud \& DevOps:} AWS, Docker, GCP (Cloud Run, Pub/Sub), GitHub Actions, Cloudflare \\
+      \textbf{Databases:} PostgreSQL, MongoDB, Redis, ClickHouse, Cassandra, Prisma, Drizzle, TypeORM \\
+      \textbf{Messaging/Data Infra:} Apache Kafka, RabbitMQ, Redis Pub/Sub, Databricks \\
+      \textbf{Other:} Stripe (payment integrations), Vector DBs, semantic search, ETL pipelines \\
+    }}
+  \end{itemize}
+
+\end{document}
